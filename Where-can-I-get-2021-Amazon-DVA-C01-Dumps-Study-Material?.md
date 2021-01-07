@@ -69,5 +69,7 @@ D. Turn on S3 default encryption for the S3 bucket.
 
 **ANSWER : D**
 
+![](https://1.bp.blogspot.com/-ndGhaj7O-S0/X_b9AJBnAwI/AAAAAAAAAZM/ZNL5bQIRsSI-Qf-hl6ra0VzStT_klP2XwCLcBGAsYHQ/w640-h360/Amazon.jpg)
+
 Amazon DVA-C01 dumps, DVA-C01 dumps PDF, DVA-C01 Real Exam Question Answers, Real DVA-C01 Exam Dumps, Amazon DVA-C01 study guide, DVA-C01 dumps, Real DVA-C01 Dumps PDF, DVA-C01 Online Test Engine, DVA-C01 Online Practice Software
 
